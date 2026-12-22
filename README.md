@@ -84,4 +84,4 @@ The model step takes 15 to 25 minutes on a laptop. For the 2014 check, run `pyth
 
 Danny Nguyen, BSc Finance, BI Norwegian Business School. [LinkedIn](https://www.linkedin.com/in/ngdanny03)
 
-I built this pipeline for the Team 10 group project in Artificial Intelligence for Finance at ESSEC Business School, autumn 2026. I used Gen AI to help write the code.
+I built this pipeline for a group project in Artificial Intelligence for Finance at ESSEC Business School, autumn 2026. I used Gen AI to help write the code.
