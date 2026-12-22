@@ -1,5 +1,5 @@
 # =============================================================================
-# AI FOR FINANCE - Group project - Team 10
+# AI FOR FINANCE - Group project
 # Step 5: the forecast model, and the test of our project claim
 #
 # Claim we test: "External factors improve a 6-week cash forecast, and by how much

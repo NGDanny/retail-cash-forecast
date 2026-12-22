@@ -1,4 +1,4 @@
-# Team 10 prompt library
+# Prompt library
 
 Cash forecast for a retail company in Germany using external factors.
 Every prompt we use in the project, what it is for, and the rules around it.

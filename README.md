@@ -4,7 +4,7 @@ A treasurer needs to know how much cash the stores bring in over the next six we
 
 **Result:** the average weekly error for the whole chain falls from EUR 3.15m to EUR 1.22m, compared with using the same week last year.
 
-<!-- Add a screenshot of cash_dashboard.html here: ![Dashboard](docs/dashboard.png) -->
+![Cash-In Monitor dashboard](dashboard.png)
 
 ## Results
 

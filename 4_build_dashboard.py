@@ -1,5 +1,5 @@
 # =============================================================================
-# AI FOR FINANCE - Group project - Team 10
+# AI FOR FINANCE - Group project
 # Step 4: the treasurer's cash screen (final version)
 #
 # Builds ONE html file from the outputs of steps 3 and 5. Open it in any browser:
@@ -165,7 +165,7 @@ tr.best td{background:#EEF6F1;font-weight:600} tr.base td{color:#666}
 footer{font-size:11px;color:#777;text-align:center;padding:16px}
 </style></head><body>
 <header><h1>Cash-In Monitor</h1>
-<p>Team 10 · AI for Finance · 6-week cash in forecast for the treasurer · Rossmann data (Germany, 2013-2015) with holidays, events and payday as external factors</p></header>
+<p>AI for Finance · 6-week cash in forecast for the treasurer · Rossmann data (Germany, 2013-2015) with holidays, events and payday as external factors</p></header>
 <main>
 <div class="controls">
   <div><label for="state">Region</label><select id="state"></select></div>
@@ -269,7 +269,7 @@ function draw(){
 
   if (c2) c2.destroy();
   c2 = new Chart(document.getElementById("c2"), {data:{labels: D.bt_weeks, datasets:[
-    {type:"bar", label:"Actual", data: act, backgroundColor:"#D9DEE5"},
+    {type:"bar", label:"Actual", data: act, backgroundColor:"#D9DEE5", order:1},
     {type:"line", label: model==="best" ? "Forecast with external factors" : "Forecast without external factors", data: fc, borderColor:"#1F3A5F", pointRadius:2, borderWidth:2},
     {type:"line", label:"Same week last year", data: base, borderColor:"#8A8F98", pointRadius:0, borderWidth:1.5, borderDash:[4,3]}]},
     options:{maintainAspectRatio:false, plugins:{legend:{position:"bottom"}, tooltip:{callbacks:{label:c=>c.dataset.label+": "+eur(c.raw)}}},

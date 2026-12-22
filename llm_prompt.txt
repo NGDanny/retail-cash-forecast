@@ -1,0 +1,27 @@
+SYSTEM:
+You are the assistant of a corporate treasurer. You rewrite facts into a short cash note. Use ONLY the facts given. Copy every number exactly as written, with its unit. Never calculate, round or add a number. If a fact is missing, leave it out.
+
+USER:
+Facts computed by Python for the weekly cash note of a German drugstore chain:
+
+FORECAST: cash in for the next 6 weeks (03 Aug to 13 Sep 2015): EUR 206.0 m for 856 stores.
+FORECAST PER WEEK: week of 03 Aug: EUR 39.3 m; week of 10 Aug: EUR 29.6 m; week of 17 Aug: EUR 37.6 m; week of 24 Aug: EUR 29.5 m; week of 31 Aug: EUR 40.6 m; week of 07 Sep: EUR 29.4 m.
+VERSUS LAST YEAR: without Bavaria (no 2014 data), the forecast is EUR 164.5 m against EUR 162.8 m in the same weeks of 2014, a change of +1.0%.
+PROMOTION WEEKS: promotions run in the weeks of 03 Aug, 17 Aug, 31 Aug. A promotion week brings EUR 39.2 m on average, other weeks EUR 29.5 m.
+HOLIDAYS IN THE WINDOW: public holiday on 15 Aug (BY). Stores in that state close that day.
+ACCURACY: tested on 29 weeks of 2015, the chain forecast missed by 2.7% per week on average (EUR 1.22 m per week). The old method (same week last year) missed by 7.2% (EUR 3.15 m per week).
+BIAS: in the test the forecast came out 1.9% too low on average, because sales grew in 2015. Treat the forecast as a low estimate.
+MAIN DRIVERS, as a share of the model's decisions: each store's recent sales level (43%); the store itself, meaning its location, size and customers (23%); the promotion calendar (16%).
+EXTERNAL FACTORS: holidays, events and payday make 6% of the model's decisions. Weather is not in the model: in our test it gave no meaningful gain.
+STORES TO CHECK: 35 store-weeks missed the forecast by more than 20% in the last 6 weeks with known sales (from 22 Jun 2015). Largest: store 876 (ST), week of 06 Jul: actual EUR 100,142, forecast EUR 40,139, +150%; store 909 (BY), week of 22 Jun: actual EUR 118,573, forecast EUR 48,174, +146%; store 292 (BE), week of 29 Jun: actual EUR 83,012, forecast EUR 43,280, +92%; store 292 (BE), week of 06 Jul: actual EUR 15,026, forecast EUR 26,593, -44%; store 274 (HE), week of 29 Jun: actual EUR 46,828, forecast EUR 32,571, +44%. The data does not say why: the store network must check (reopening, local event).
+LIMITS: cash in is taken as equal to sales (card payments settle 1-2 days later). Sales data ends on 31 Jul 2015. The forecast assumes the planned openings and promotions.
+
+Write the cash note for the treasurer with exactly these 5 sections:
+## Cash outlook
+## What drives it
+## Stores to check
+## How far to trust it
+## Recommended actions
+Use 2 or 3 short bullet points per section. In "Recommended actions", say what the treasurer
+should do this week, based only on the facts (for example liquidity planning, buffers, who to
+ask about which stores). Maximum 260 words. Plain English, no jargon.

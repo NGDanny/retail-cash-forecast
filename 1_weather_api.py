@@ -1,5 +1,5 @@
 # =============================================================================
-# AI FOR FINANCE - Class 5 assignment - Team 10
+# AI FOR FINANCE - Class 5 assignment
 # Step 1: connect to an external source with a FREE API call (Open-Meteo)
 #
 # What it does: for each German state where Rossmann has stores, ask the

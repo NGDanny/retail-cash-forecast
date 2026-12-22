@@ -1,0 +1,204 @@
+{
+  "test": {
+    "start_dates": [
+      "2015-01-05",
+      "2015-02-16",
+      "2015-03-30",
+      "2015-05-11",
+      "2015-06-22"
+    ],
+    "horizon_weeks": 6,
+    "store_weeks_tested": 31552,
+    "weeks_tested": 29,
+    "same_store_weeks_as_baseline": true
+  },
+  "results": [
+    {
+      "model": "Baseline",
+      "description": "Same week last year",
+      "error_per_store_week_pct": 10.6,
+      "error_same_promo_calendar_pct": 8.4,
+      "error_different_promo_calendar_pct": 29.4,
+      "chain_error_per_week_pct": 7.2,
+      "chain_error_per_week_eur_m": 3.15,
+      "chain_bias_pct": -2.7
+    },
+    {
+      "model": "Model 1",
+      "description": "LightGBM, internal data only",
+      "error_per_store_week_pct": 6.3,
+      "error_same_promo_calendar_pct": 6.2,
+      "error_different_promo_calendar_pct": 7.0,
+      "chain_error_per_week_pct": 3.8,
+      "chain_error_per_week_eur_m": 1.73,
+      "chain_bias_pct": -1.6
+    },
+    {
+      "model": "Model 2",
+      "description": "+ holidays and events",
+      "error_per_store_week_pct": 5.3,
+      "error_same_promo_calendar_pct": 5.3,
+      "error_different_promo_calendar_pct": 5.8,
+      "chain_error_per_week_pct": 2.9,
+      "chain_error_per_week_eur_m": 1.28,
+      "chain_bias_pct": -2.2
+    },
+    {
+      "model": "Model 3",
+      "description": "+ improved holiday calendar (catch-up, bridge days, Carnival)",
+      "error_per_store_week_pct": 5.3,
+      "error_same_promo_calendar_pct": 5.3,
+      "error_different_promo_calendar_pct": 5.5,
+      "chain_error_per_week_pct": 2.8,
+      "chain_error_per_week_eur_m": 1.27,
+      "chain_bias_pct": -2.0
+    },
+    {
+      "model": "Model 4",
+      "description": "+ payday (days to month end)",
+      "error_per_store_week_pct": 5.3,
+      "error_same_promo_calendar_pct": 5.3,
+      "error_different_promo_calendar_pct": 5.5,
+      "chain_error_per_week_pct": 2.7,
+      "chain_error_per_week_eur_m": 1.22,
+      "chain_bias_pct": -1.9
+    },
+    {
+      "model": "Model 5",
+      "description": "+ weather, realistic (forecast wk 1-2, normal wk 3-6)",
+      "error_per_store_week_pct": 5.3,
+      "error_same_promo_calendar_pct": 5.3,
+      "error_different_promo_calendar_pct": 5.6,
+      "chain_error_per_week_pct": 2.7,
+      "chain_error_per_week_eur_m": 1.21,
+      "chain_bias_pct": -1.7
+    },
+    {
+      "model": "Model 6",
+      "description": "+ weather, perfect (actual weather all 6 weeks)",
+      "error_per_store_week_pct": 5.3,
+      "error_same_promo_calendar_pct": 5.3,
+      "error_different_promo_calendar_pct": 5.6,
+      "chain_error_per_week_pct": 2.8,
+      "chain_error_per_week_eur_m": 1.27,
+      "chain_bias_pct": -1.9
+    }
+  ],
+  "error_per_store_week_by_horizon_week_pct": {
+    "Model 1": {
+      "1": 9.2,
+      "2": 5.2,
+      "3": 6.5,
+      "4": 6.0,
+      "5": 5.7,
+      "6": 4.9
+    },
+    "Model 2": {
+      "1": 5.8,
+      "2": 4.7,
+      "3": 6.2,
+      "4": 5.0,
+      "5": 5.2,
+      "6": 5.2
+    },
+    "Model 3": {
+      "1": 5.7,
+      "2": 4.7,
+      "3": 5.9,
+      "4": 4.9,
+      "5": 5.4,
+      "6": 5.2
+    },
+    "Model 4": {
+      "1": 5.8,
+      "2": 4.6,
+      "3": 5.8,
+      "4": 4.9,
+      "5": 5.4,
+      "6": 5.3
+    },
+    "Model 5": {
+      "1": 5.8,
+      "2": 4.7,
+      "3": 5.8,
+      "4": 4.8,
+      "5": 5.9,
+      "6": 5.0
+    },
+    "Model 6": {
+      "1": 5.8,
+      "2": 4.7,
+      "3": 5.8,
+      "4": 5.0,
+      "5": 5.9,
+      "6": 4.9
+    }
+  },
+  "feature_importance_by_group_pct": {
+    "holidays and events": 2.9,
+    "improved holiday calendar": 2.0,
+    "internal": 94.0,
+    "payday": 1.1
+  },
+  "top_10_features": [
+    {
+      "feature": "SalesLevelLag6w",
+      "group": "internal",
+      "gain_pct": 43.45
+    },
+    {
+      "feature": "Store",
+      "group": "internal",
+      "gain_pct": 23.28
+    },
+    {
+      "feature": "Promo",
+      "group": "internal",
+      "gain_pct": 15.55
+    },
+    {
+      "feature": "DayOfWeek",
+      "group": "internal",
+      "gain_pct": 5.37
+    },
+    {
+      "feature": "WeekOfYear",
+      "group": "internal",
+      "gain_pct": 2.65
+    },
+    {
+      "feature": "StoreType",
+      "group": "internal",
+      "gain_pct": 1.17
+    },
+    {
+      "feature": "DaysToHoliday",
+      "group": "holidays and events",
+      "gain_pct": 1.16
+    },
+    {
+      "feature": "DaysToMonthEnd",
+      "group": "payday",
+      "gain_pct": 1.08
+    },
+    {
+      "feature": "Month",
+      "group": "internal",
+      "gain_pct": 1.0
+    },
+    {
+      "feature": "DayOfMonth",
+      "group": "internal",
+      "gain_pct": 0.97
+    }
+  ],
+  "store_alerts_last_6_weeks": 35,
+  "avg_weekly_chain_sales_eur_m": 44.7,
+  "next_6_weeks_forecast_eur_m": 206.0,
+  "next_6_weeks_stores": 856,
+  "assumptions": [
+    "Cash in = sales. Card payments settle 1-2 days later, ignored at weekly level.",
+    "The opening and promotion calendar for the next 6 weeks is known in advance.",
+    "Weeks 1-2 use actual weather as a stand-in for a weather forecast."
+  ]
+}

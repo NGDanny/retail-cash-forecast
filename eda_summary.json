@@ -1,0 +1,64 @@
+{
+  "data": {
+    "rows": 1017209,
+    "stores": 1115,
+    "first_day": "2013-01-01",
+    "last_day": "2015-07-31",
+    "missing_values_in_sales_file": 0,
+    "stores_missing_competition_distance": 3,
+    "days_with_only_935_stores": 184,
+    "gap_first_day": "2014-07-01",
+    "missing_stores_by_state": {
+      "BY": 180
+    },
+    "closed_store_days_share_pct": 17.0,
+    "open_days_with_zero_sales": 54,
+    "weather_rows": 11304
+  },
+  "cash": {
+    "total_sales_eur_bn": 5.87,
+    "avg_sales_per_open_store_day_eur": 6956,
+    "avg_basket_eur": 9.49,
+    "corr_sales_customers": 0.82
+  },
+  "seasonality": {
+    "best_month": "2014-12",
+    "december_vs_average_pct": 20.6
+  },
+  "drivers_pct_vs_other_days": {
+    "Promotion day": 38.8,
+    "Monday": 22.4,
+    "School holiday": 4.4,
+    "Saturday": -18.2,
+    "Competitor < 1 km": 7.4
+  },
+  "store_type_avg_daily_sales_eur": {
+    "a": 6926,
+    "b": 10233,
+    "c": 6933,
+    "d": 6822
+  },
+  "weather_effect_pct_vs_normal_day": {
+    "all_days": {
+      "Dry": 0.2,
+      "Rain 1-10 mm": -0.2,
+      "Heavy rain > 10 mm": -0.4
+    },
+    "saturdays": {
+      "Dry": 0.4,
+      "Rain 1-10 mm": -0.4,
+      "Heavy rain > 10 mm": -2.3
+    },
+    "frost_days_max_temp_below_0": -3.2,
+    "corr_rain_vs_gap": -0.013
+  },
+  "baseline_same_week_last_year": {
+    "store_weeks_tested": 31552,
+    "weeks_tested": 29,
+    "avg_error_per_store_week_pct": 10.6,
+    "error_when_promo_calendar_same_pct": 8.4,
+    "error_when_promo_calendar_different_pct": 29.4,
+    "share_of_store_weeks_with_different_promo_pct": 10.6,
+    "avg_error_national_week_pct": 7.2
+  }
+}

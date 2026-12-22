@@ -1,5 +1,5 @@
 # =============================================================================
-# AI FOR FINANCE - Group project - Team 10
+# AI FOR FINANCE - Group project
 # Step 1b: build the EXTERNAL FACTORS table, one row per state and day
 #
 # Why: our project title is "cash forecast using external factors". This script

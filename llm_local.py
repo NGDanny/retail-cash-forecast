@@ -1,5 +1,5 @@
 # =============================================================================
-# AI FOR FINANCE - Group project - Team 10
+# AI FOR FINANCE - Group project
 # Shared helper for the two Gen AI steps (2b_llm_eda.py and 3_llm_explain.py)
 #
 #   ask_local_llm()  sends a system + user prompt to a local model on Ollama.

@@ -1,0 +1,21 @@
+{
+  "headlines": 14,
+  "tagged_by": {
+    "qwen3:1.7b": 14
+  },
+  "events_in_backtest": 13,
+  "national_news_weeks": [
+    "2015-01-19",
+    "2015-04-13",
+    "2015-05-04",
+    "2015-05-11",
+    "2015-05-18",
+    "2015-05-25",
+    "2015-06-01",
+    "2015-06-29"
+  ],
+  "avg_abs_miss_news_weeks_pct": 2.9,
+  "avg_abs_miss_other_weeks_pct": 2.6,
+  "avg_signed_miss_news_weeks_pct": -2.9,
+  "note": "Few weeks: a pattern to discuss, not proof. The model has no strike flag."
+}

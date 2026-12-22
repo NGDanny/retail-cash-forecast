@@ -1,0 +1,8 @@
+DATA: 1,017,209 store-days for 1,115 stores, 2013-01-01 to 2015-07-31. No missing sales values. 3 stores have no competitor distance.
+GAP: 180 stores in Bavaria (BY) have no data from 2014-07-01 to the end of 2014.
+CLOSED DAYS: stores are closed on 17.0% of store-days (Sundays and holidays). 54 store-days are open but record zero sales: these are data errors or very rare events, not closed days.
+SIZE: total sales over the whole period: EUR 5.87 bn. This is history, not a forecast. Average sales per open store-day: EUR 6,956.
+SEASON: December sells 20.6% more than an average month.
+DRIVERS, sales per store-day compared with other days: Promotion day: +38.8%; Monday: +22.4%; School holiday: +4.4%; Saturday: -18.2%; Competitor < 1 km: +7.4%.
+WEATHER, sales compared with the same store, month, weekday and promotion status: heavy rain -0.4%, frost days -3.2%. These effects are small: weather explains little of the day-to-day change in sales.
+OLD METHOD (same week last year): misses by 10.6% per store-week and 7.2% per week for the whole chain. When the promotion calendar differs from last year (10.6% of store-weeks), it misses by 29.4%.

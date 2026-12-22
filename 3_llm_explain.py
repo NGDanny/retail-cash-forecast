@@ -1,5 +1,5 @@
 # =============================================================================
-# AI FOR FINANCE - Group project - Team 10
+# AI FOR FINANCE - Group project
 # Step 3: the weekly CASH NOTE for the treasurer, written by a LOCAL LLM
 #
 # Rule from Class 4: Python does the maths, Gen AI writes the explanation.

@@ -1,5 +1,5 @@
 # =============================================================================
-# AI FOR FINANCE - Group project - Team 10
+# AI FOR FINANCE - Group project
 # Automation: runs the whole pipeline in order and logs every step.
 # Schedule it once a week, so the treasurer finds a fresh note and dashboard
 # every Monday morning (Class 5: automation with Python and a scheduler).

@@ -1,0 +1,32 @@
+feature,gain_pct,group
+SalesLevelLag6w,43.45,internal
+Store,23.28,internal
+Promo,15.55,internal
+DayOfWeek,5.37,internal
+WeekOfYear,2.65,internal
+StoreType,1.17,internal
+DaysToHoliday,1.16,holidays and events
+DaysToMonthEnd,1.08,payday
+Month,1.0,internal
+DayOfMonth,0.97,internal
+State,0.87,holidays and events
+HolidaysInWeek,0.7,improved holiday calendar
+DaysSinceHoliday,0.55,holidays and events
+HolidayYesterday,0.5,improved holiday calendar
+HolidayTomorrow,0.32,improved holiday calendar
+GoogleTrendLag6w,0.21,holidays and events
+Carnival,0.17,improved holiday calendar
+CompetitionDistance,0.17,internal
+DaysToSchoolHoliday,0.14,improved holiday calendar
+Assortment,0.13,internal
+DaysSinceSchoolHoliday,0.13,improved holiday calendar
+ClosedLast14d,0.12,internal
+CompetitionOpenMonths,0.08,internal
+ClosedNext14d,0.06,internal
+SchoolHoliday,0.05,holidays and events
+StateHoliday,0.05,holidays and events
+Promo2Active,0.02,internal
+BridgeDay,0.02,improved holiday calendar
+GermanyMatch,0.02,holidays and events
+DayAfterGermanyMatch,0.01,holidays and events
+WorldCup,0.01,holidays and events

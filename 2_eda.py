@@ -1,5 +1,5 @@
 # =============================================================================
-# AI FOR FINANCE - Class 5 assignment - Team 10
+# AI FOR FINANCE - Class 5 assignment
 # Step 2: exploratory data analysis (EDA)
 #
 # Business objective: help a retailer's treasurer know how much cash the

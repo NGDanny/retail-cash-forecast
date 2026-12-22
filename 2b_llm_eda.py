@@ -1,5 +1,5 @@
 # =============================================================================
-# AI FOR FINANCE - Group project - Team 10
+# AI FOR FINANCE - Group project
 # Step 2b: Gen AI in the ANALYSIS: a local LLM reads the EDA results, links them
 # to our 3 missions and challenges them (Class 5 assignment, Class 7 framework:
 # "Generative and Analytical AI to understand the data").

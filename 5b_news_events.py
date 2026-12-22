@@ -1,5 +1,5 @@
 # =============================================================================
-# AI FOR FINANCE - Group project - Team 10
+# AI FOR FINANCE - Group project
 # Step 5b: UNSTRUCTURED data. News headlines -> events, with a local LLM
 #
 # Why: the course framework asks for structured AND unstructured data. Our sales,
