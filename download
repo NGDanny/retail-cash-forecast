@@ -1,6 +1,0 @@
-data/
-__pycache__/
-*.pyc
-.DS_Store
-.env
-output/pipeline.log
