@@ -45,7 +45,7 @@ I chose the features after looking at the 2015 errors. To test for overfitting, 
 
 `run_pipeline.py` runs every step in this order.
 
-**Python computes, the LLM explains.** The language model runs locally through Ollama and receives finished facts, never raw data. A Python check compares every number in the cash note with those facts and flags any number not found there. The check does not catch wrong reasoning, so a person reads the note before sharing.
+**Python computes, the LLM explains.** The language model runs locally through Ollama. For the cash note, it receives finished facts, never raw sales data. For the news step, it reads headlines, and Python validates the fields it extracts. A Python check compares every number in the cash note with those facts and flags any number not found there. The check does not catch wrong reasoning, so a person reads the note before sharing.
 
 ## Run the project
 
